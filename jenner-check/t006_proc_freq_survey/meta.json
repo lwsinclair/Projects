@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_proc_freq_survey",
+  "source_file": "AFREQ2.sas",
+  "source_blob_sha": "878e0c5235fdc24d33d502486a6b8d23156764eb",
+  "source_commit": "cdd0c2108d9109b1a0a23149a5a0abb15ef5b36f",
+  "tier": "real_data",
+  "notes": "PROC FREQ with FORMAT-based ordering; substituted inline DATALINES with 25 rows from repo's SURVEY.csv; used cross-tab without chi-square to avoid small-cell warning"
+}

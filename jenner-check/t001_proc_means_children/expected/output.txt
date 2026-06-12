@@ -1,0 +1,31 @@
+                                                PROC MEANS, simplest use                                                
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ WEIGHT         12     62.7500000      8.9861004     51.0000000     77.0000000
+ HEIGHT         12     52.7500000      6.8240884     42.0000000     62.0000000
+ AGE            12      8.9166667      1.8319554      6.0000000     12.0000000
+ -----------------------------------------------------------------------------
+
+                                     PROC MEANS, limit decimals, specify variables                                      
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev     Minimum     Maximum
+ -----------------------------------------------------------------
+ WEIGHT         12       62.75        8.99       51.00       77.00
+ HEIGHT         12       52.75        6.82       42.00       62.00
+ -----------------------------------------------------------------
+
+                                        PROC MEANS, specify statistics to report                                        
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean   Std Error      Median
+ -----------------------------------------------------
+ WEIGHT         12       62.75        2.59       61.00
+ HEIGHT         12       52.75        1.97       53.00
+ -----------------------------------------------------
+

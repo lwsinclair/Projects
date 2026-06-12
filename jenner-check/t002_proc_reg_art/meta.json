@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_reg_art",
+  "source_file": "AREG1.sas",
+  "source_blob_sha": "3541dbee158574d51ffb19b271a2abe3c0257cda",
+  "source_commit": "cdd0c2108d9109b1a0a23149a5a0abb15ef5b36f",
+  "tier": "real_data",
+  "notes": "Simple linear regression (TASK~CREATE) on ART dataset; no edits required"
+}

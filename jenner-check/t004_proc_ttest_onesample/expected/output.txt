@@ -1,0 +1,73 @@
+                                      Single sample t-test, using PROC UNIVARIATE                                       
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LENGTH
+
+                                                        Moments
+
+                            N                          20    Sum Weights                 20
+                            Mean                    3.993    Sum Observations         79.86
+                            Std Deviation      0.02226633    Variance            0.00049579
+                            Skewness           -0.4201851    Kurtosis            -0.3765442
+                            Uncorrected SS       318.8904    Corrected SS           0.00942
+                            Coeff Variation    0.55763412    Std Error Mean       0.0049789
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      3.99300     Std Deviation            0.02227
+                                 Median    3.99500     Variance                 0.00050
+                                 Mode      4.01000     Range                    0.08000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      3.950000
+1%          3.950000
+5%          3.950000
+10%         3.960000
+25% Q1      3.980000
+50% Median  3.995000
+75% Q3      4.010000
+90%         4.020000
+95%         4.025000
+99%         4.030000
+100% Max    4.030000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     3.950000  Value     4.010000
+Value     3.950000  Value     4.010000
+Value     3.970000  Value     4.020000
+Value     3.970000  Value     4.020000
+Value     3.980000  Value     4.030000
+
+
+                                               Tests for Location: Mu0=4
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -1.40593    Pr > |t|    0.1759
+                                    Sign           M      -1.5    Pr >= |M|   0.6291
+                                    Signed Rank    S     -26.5    Pr >= |S|   0.2240
+
+                                         Single sample t-test using PROC TTEST                                          
+
+         The TTEST Procedure          
+          Variable:  LENGTH           
+
+       N      Mean   Std Dev   Std Err
+--------  --------  --------  --------
+      20    3.9930    0.0223    0.0050
+
+       H0: Mean = 4.0       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      19     -1.41    0.1759
+

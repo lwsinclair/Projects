@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_proc_means_by_group",
+  "source_file": "AMEANS2.sas",
+  "source_blob_sha": "28131cce19e83a9e98f411e3ecdab90877f55786",
+  "source_commit": "cdd0c2108d9109b1a0a23149a5a0abb15ef5b36f",
+  "tier": "real_data",
+  "notes": "PROC MEANS with BY and CLASS groupings on fertilizer weight gain data; no edits required"
+}

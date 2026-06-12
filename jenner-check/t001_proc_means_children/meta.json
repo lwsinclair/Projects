@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_means_children",
+  "source_file": "AMEANS1.sas",
+  "source_blob_sha": "5e10564dbd353ac90bcc6f8888c098ff9f4501c5",
+  "source_commit": "cdd0c2108d9109b1a0a23149a5a0abb15ef5b36f",
+  "tier": "real_data",
+  "notes": "PROC MEANS on children weight/height/age data; three variations of PROC MEANS output; no edits required"
+}
